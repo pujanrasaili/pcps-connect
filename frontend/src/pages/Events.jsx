@@ -1,13 +1,14 @@
 import CalendarSubscribe from "../components/CalendarSubscribe";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { FaTimes, FaList, FaRegCalendarAlt } from "react-icons/fa";
+import { FaTimes, FaList, FaRegCalendarAlt, FaTicketAlt, FaTag } from "react-icons/fa";
 import EventCard from "../components/EventCard";
 import SearchBar from "../components/SearchBar";
 import FilterButtons from "../components/FilterButtons";
 import Reveal from "../components/Reveal";
 import EmptyState from "../components/EmptyState";
 import ListLoadFailed from "../components/ListLoadFailed";
+import FilterToggle from "../components/FilterToggle";
 import { useEvents } from "../context/EventsContext";
 import { useAuth } from "../context/AuthContext";
 import { useLang } from "../context/LanguageContext";
@@ -201,25 +202,13 @@ export default function Events() {
           <FilterButtons options={categories} active={category} onChange={setCategory} />
         </div>
 
-        <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-          <label className="inline-flex cursor-pointer items-center gap-2 text-sm text-slate-600 max-sm:py-2.5 dark:text-slate-300">
-            <input
-              type="checkbox"
-              checked={openOnly}
-              onChange={(e) => update({ open: e.target.checked })}
-              className="h-4 w-4 rounded-sm border-slate-300 text-primary-600 focus:ring-primary-500"
-            />
+        <div className="mt-4 flex flex-wrap gap-2">
+          <FilterToggle checked={openOnly} onChange={(on) => update({ open: on })} icon={FaTicketAlt}>
             {t("Only events with spots left")}
-          </label>
-          <label className="inline-flex cursor-pointer items-center gap-2 text-sm text-slate-600 max-sm:py-2.5 dark:text-slate-300">
-            <input
-              type="checkbox"
-              checked={freeOnly}
-              onChange={(e) => update({ free: e.target.checked })}
-              className="h-4 w-4 rounded-sm border-slate-300 text-primary-600 focus:ring-primary-500"
-            />
+          </FilterToggle>
+          <FilterToggle checked={freeOnly} onChange={(on) => update({ free: on })} icon={FaTag}>
             {t("Free events only")}
-          </label>
+          </FilterToggle>
         </div>
 
         {clubFilter && (
