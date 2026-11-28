@@ -50,13 +50,13 @@ test("search narrows the list by name or place, and Clear filters brings everyth
 
 test("'only events with spots left' and 'free events only' filter the list, and the choice is in the address", async ({ page }) => {
   await open(page);
-  await page.getByLabel("Only events with spots left").click();
+  await page.getByText("Only events with spots left", { exact: true }).click();
   await expect(page.getByLabel("Only events with spots left")).toBeChecked();
   await expect(shown(page, "Full House Seminar")).toHaveCount(0);
   await expect(shown(page, "Hack Night")).toBeVisible();
   await expect(page).toHaveURL(/open=/);
 
-  await page.getByLabel("Free events only").click();
+  await page.getByText("Free events only", { exact: true }).click();
   await expect(page.getByLabel("Free events only")).toBeChecked();
   await expect(shown(page, "Paid Pottery Class")).toHaveCount(0);
   await expect(shown(page, "Hack Night")).toBeVisible();
