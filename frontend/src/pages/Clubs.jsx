@@ -9,6 +9,7 @@ import Modal from "../components/Modal";
 import Reveal from "../components/Reveal";
 import EmptyState from "../components/EmptyState";
 import ListLoadFailed from "../components/ListLoadFailed";
+import FilterToggle from "../components/FilterToggle";
 import { useClubs } from "../context/ClubsContext";
 import { useEvents } from "../context/EventsContext";
 import { formatDate, isUpcoming } from "../utils/formatDate";
@@ -191,15 +192,9 @@ export default function Clubs() {
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
           {isAuthenticated ? (
-            <label className="inline-flex cursor-pointer items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
-              <input
-                type="checkbox"
-                checked={mineOnly}
-                onChange={(e) => setFilter("mine", e.target.checked ? "1" : "")}
-                className="h-4 w-4 rounded-sm border-slate-300 text-primary-600 focus:ring-primary-500"
-              />
+            <FilterToggle checked={mineOnly} onChange={(on) => setFilter("mine", on ? "1" : "")} icon={FaUsers}>
               {t("Only clubs I've joined")}
-            </label>
+            </FilterToggle>
           ) : (
             <span />
           )}
