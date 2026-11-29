@@ -8,7 +8,7 @@ test.use({ viewport: { width: 390, height: 844 } });
 test("clubs filters fit on one row on a phone", async ({ page }) => {
   const problems = await setUp(page, { role: "student" });
   await page.goto("/clubs");
-  const mine = page.getByRole("checkbox", { name: "Only clubs I've joined" });
+  const mine = page.getByText("Only clubs I've joined", { exact: true });
   const sort = page.getByLabel("Sort by");
   await expect(mine).toBeVisible();
   const a = await mine.boundingBox();
