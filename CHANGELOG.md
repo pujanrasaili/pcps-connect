@@ -2,6 +2,10 @@
 
 What changed in PCPS Connect, newest first. This lists changes people notice; the full history is in `git log`.
 
+## 29 November 2026: the same filter pill on Clubs
+
+- **"Only clubs I've joined"** on the Clubs page is now the same pill as the filters on Events, so the two pages feel alike.
+
 ## 29 November 2026: nicer filters on Events
 
 - **Filter pills.** "Only events with spots left" and "Free events only" were small tick boxes. They are now pills that match the category buttons: outlined when off, filled blue with a tick when on, in light and dark mode. They are still real checkboxes underneath, so the keyboard and screen readers work as before, and on phones they are taller and easier to tap.
