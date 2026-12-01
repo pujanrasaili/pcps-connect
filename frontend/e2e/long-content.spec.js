@@ -60,3 +60,13 @@ test("an event's category label stays clear of its date badge", async ({ page })
   const date = await card.locator("div.rounded-xl").first().boundingBox();
   expect(label.x).toBeGreaterThanOrEqual(date.x + date.width);
 });
+
+test("the dashboard does not scroll sideways when a club the student leads has a very long name", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await setUp(page, { lang: "en", role: "user" });
+  await withLongContent(page);
+  await page.goto("/dashboard");
+  await expect(page.getByText(/Patan College Of Professional Studies Computer/).first()).toBeVisible();
+  const extra = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(extra).toBeLessThanOrEqual(0);
+});
