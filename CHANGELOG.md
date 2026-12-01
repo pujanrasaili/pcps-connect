@@ -2,6 +2,10 @@
 
 What changed in PCPS Connect, newest first. This lists changes people notice; the full history is in `git log`.
 
+## 1 December 2026: very long names
+
+- **Long event categories and titles.** On event cards the category label (for example "Workshop, Technology, Career & Professional Growth") used to run under the date badge on small phones. It now stops with "…" and shows the full text when you hover or press on it. Very long event titles keep to three lines and very long club names wrap instead of being cut off.
+
 ## 29 November 2026: the same filter pill on Clubs
 
 - **"Only clubs I've joined"** on the Clubs page is now the same pill as the filters on Events, so the two pages feel alike.
