@@ -45,8 +45,11 @@ export default function EventCard({ event }) {
           </span>
         </div>
         {event.category && (
-          <span className="badge absolute right-3 top-3 bg-white/90 dark:bg-slate-900/90 text-slate-700 dark:text-slate-200">
-            {t(event.category)}
+          <span
+            className="badge absolute right-3 top-3 max-w-[calc(100%-6rem)] bg-white/90 dark:bg-slate-900/90 text-slate-700 dark:text-slate-200"
+            title={t(event.category)}
+          >
+            <span className="truncate">{t(event.category)}</span>
           </span>
         )}
         {isPast && (
@@ -58,7 +61,7 @@ export default function EventCard({ event }) {
           <p className="text-xs font-medium opacity-90">
             {event.createdBy?.name ? t("Organized by {name}", { name: event.createdBy.name }) : ""}
           </p>
-          <h3 className="font-display text-lg font-semibold leading-tight">
+          <h3 className="font-display text-lg font-semibold leading-tight line-clamp-3 wrap-anywhere">
             {event.title}
           </h3>
         </div>
