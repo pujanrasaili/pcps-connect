@@ -215,7 +215,7 @@ export default function Dashboard() {
           <div className="flex min-w-0 items-center gap-3">
             <FaClock className="shrink-0 text-amber-500" />
             <p className="min-w-0 text-sm text-slate-700 dark:text-slate-200">
-              {t("Waiting for approval:")} <strong>{waitingClubs.map((c) => c.name).join(", ")}</strong>. {t("You will get a message when the club decides.")}
+              {t("Waiting for approval:")} <strong className="wrap-anywhere">{waitingClubs.map((c) => c.name).join(", ")}</strong>. {t("You will get a message when the club decides.")}
             </p>
           </div>
           <Link to="/clubs" className="shrink-0 text-sm font-semibold text-primary-600 dark:text-primary-300">
@@ -229,7 +229,7 @@ export default function Dashboard() {
           <div className="flex min-w-0 items-center gap-3">
             <FaUserTie className="shrink-0 text-amber-500" />
             <p className="min-w-0 text-sm text-slate-700 dark:text-slate-200">
-              {t("You lead")} <strong>{ledClubs.map((c) => c.name).join(", ")}</strong>. {t("Create events, see registrations and check students in.")}
+              {t("You lead")} <strong className="wrap-anywhere">{ledClubs.map((c) => c.name).join(", ")}</strong>. {t("Create events, see registrations and check students in.")}
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-x-4 gap-y-1">
