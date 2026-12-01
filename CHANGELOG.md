@@ -4,7 +4,7 @@ What changed in PCPS Connect, newest first. This lists changes people notice; th
 
 ## 1 December 2026: very long names
 
-- **Long event categories and titles.** On event cards the category label (for example "Workshop, Technology, Career & Professional Growth") used to run under the date badge on small phones. It now stops with "…" and shows the full text when you hover or press on it. Very long event titles keep to three lines and very long club names wrap instead of being cut off.
+- **Long event categories and titles.** On event cards the category label (for example "Workshop, Technology, Career & Professional Growth") used to run under the date badge on small phones. It now stops with "…" and shows the full text when you hover or press on it. Very long event titles keep to three lines and very long club names wrap instead of being cut off. The same on the Dashboard: a very long club name in "You lead" or "Waiting for approval" no longer makes the page scroll sideways on a phone.
 
 ## 29 November 2026: the same filter pill on Clubs
 
