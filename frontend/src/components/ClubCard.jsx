@@ -57,7 +57,7 @@ export default function ClubCard({ club, onView }) {
         </button>
       </div>
       <div className="p-5">
-        <h3 className="font-display text-lg font-semibold text-slate-800 dark:text-slate-100">
+        <h3 className="font-display text-lg font-semibold text-slate-800 wrap-anywhere dark:text-slate-100">
           {club.name}
         </h3>
         <p className="mt-2 text-sm text-slate-500 dark:text-slate-400 line-clamp-2">
