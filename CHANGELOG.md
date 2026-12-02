@@ -2,6 +2,11 @@
 
 What changed in PCPS Connect, newest first. This lists changes people notice; the full history is in `git log`.
 
+## 3 December 2026: error messages follow the language
+
+- **Messages switch language straight away.** Error messages such as "Failed to load users" were translated when the request failed, so switching language afterwards left the old language on screen. They are now translated when shown, on the admin pages, the certificate pages, the activity record, the check-in code and the club stats pop-up.
+- **Code cleanup.** Nine "missing dependency" lint hints are gone, and the admin Users and Check-in pages now load through stable functions instead of ones re-created on every render. No visible change.
+
 ## 1 December 2026: very long names
 
 - **Long event categories and titles.** On event cards the category label (for example "Workshop, Technology, Career & Professional Growth") used to run under the date badge on small phones. It now stops with "…" and shows the full text when you hover or press on it. Very long event titles keep to three lines and very long club names wrap instead of being cut off. The same on the Dashboard: a very long club name in "You lead" or "Waiting for approval" no longer makes the page scroll sideways on a phone.
