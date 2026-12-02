@@ -4,7 +4,7 @@ const fs = require("fs");
 const path = require("path");
 
 const FILES = [
-  "adminController.js",
+  "adminEventController.js",
   "eventJoinLinkController.js",
   "eventQuestionController.js",
   "eventVolunteerController.js",
