@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { FaCheckCircle, FaExclamationCircle, FaQrcode } from "react-icons/fa";
 import { api, getErrorMessage } from "../../services/api";
@@ -16,25 +16,26 @@ export default function AdminCheckIn() {
   const urlCode = searchParams.get("code");
   const [manualCode, setManualCode] = useState("");
   const [result, setResult] = useState(null);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
+  const error = failure ? getErrorMessage(failure, t("Check-in failed")) : "";
   const [busy, setBusy] = useState(false);
   const [log, setLog] = useState([]);
   const lastSubmitted = useRef(null);
 
-  const checkIn = async (code) => {
+  const checkIn = useCallback(async (code) => {
     setBusy(true);
-    setError("");
+    setFailure(null);
     setResult(null);
     try {
       const res = await api.post("/admin/check-in", { code });
       setResult(res.data);
       setLog((prev) => addScan(prev, res.data));
     } catch (err) {
-      setError(getErrorMessage(err, t("Check-in failed")));
+      setFailure(err);
     } finally {
       setBusy(false);
     }
-  };
+  }, []);
 
   // Scanning a QR opens this page with the code in the address.
   useEffect(() => {
@@ -42,7 +43,7 @@ export default function AdminCheckIn() {
       lastSubmitted.current = urlCode;
       checkIn(urlCode);
     }
-  }, [urlCode]);
+  }, [urlCode, checkIn]);
 
   const handleManual = (e) => {
     e.preventDefault();

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { FaFileCsv } from "react-icons/fa";
 import { buildCsv, downloadCsv } from "../../utils/csv";
 import { useLang } from "../../context/LanguageContext";
@@ -25,7 +25,8 @@ export default function AdminUsers() {
   const { t } = useLang();
   const [users, setUsers] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
+  const error = failure ? getErrorMessage(failure, t("Failed to load users")) : "";
   const [query, setQuery] = useState("");
   const [statusFilter, setStatusFilter] = useState("all");
   const debouncedQuery = useDebounce(query, 250);
@@ -35,18 +36,21 @@ export default function AdminUsers() {
   const [bulkOpen, setBulkOpen] = useState(false);
   const [bulkBusy, setBulkBusy] = useState(false);
 
-  const loadUsers = () => {
+  const loadUsers = useCallback(() => {
     setLoading(true);
     api
       .get("/admin/users")
-      .then((res) => setUsers(res.data.users || []))
-      .catch((err) => setError(getErrorMessage(err, t("Failed to load users"))))
+      .then((res) => {
+        setUsers(res.data.users || []);
+        setFailure(null);
+      })
+      .catch(setFailure)
       .finally(() => setLoading(false));
-  };
+  }, []);
 
   useEffect(() => {
     loadUsers();
-  }, []);
+  }, [loadUsers]);
 
   const toggleRole = async (targetUser) => {
     const nextRole = targetUser.role === "admin" ? "user" : "admin";
