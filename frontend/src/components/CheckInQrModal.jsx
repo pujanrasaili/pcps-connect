@@ -13,23 +13,24 @@ import { browserStorage, readTickets, ticketUrl } from "../utils/offlineTickets"
 export default function CheckInQrModal({ registration, onClose }) {
   const { t } = useLang();
   const [code, setCode] = useState(null);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
+  const error = failure ? getErrorMessage(failure, t("Couldn't create your check-in code")) : "";
   const registrationId = registration?._id;
 
   useEffect(() => {
     if (!registrationId) return;
     let cancelled = false;
     setCode(null);
-    setError("");
+    setFailure(null);
     api
       .get(`/registrations/${registrationId}/check-in-code`)
       .then((res) => !cancelled && setCode(res.data.code))
       .catch((err) => {
         if (cancelled) return;
         // Offline (no answer from the server at all): use the copy saved on this phone.
-        const saved = !err?.response && readTickets(browserStorage()).find((t) => t.id === registrationId);
+        const saved = !err?.response && readTickets(browserStorage()).find((ticket) => ticket.id === registrationId);
         if (saved) setCode(saved.code);
-        else setError(getErrorMessage(err, t("Couldn't create your check-in code")));
+        else setFailure(err);
       });
     return () => {
       cancelled = true;

@@ -22,17 +22,18 @@ function Tile({ label, value, note }) {
 export default function ClubStatsModal({ club, onClose }) {
   const { t } = useLang();
   const [stats, setStats] = useState(null);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
+  const error = failure ? getErrorMessage(failure, t("Couldn't load the club stats")) : "";
 
   useEffect(() => {
     if (!club) return undefined;
     let cancelled = false;
     setStats(null);
-    setError("");
+    setFailure(null);
     api
       .get(`/leader/clubs/${club._id}/stats`)
       .then((res) => !cancelled && setStats(res.data.stats))
-      .catch((err) => !cancelled && setError(getErrorMessage(err, t("Couldn't load the club stats"))));
+      .catch((err) => !cancelled && setFailure(err));
     return () => {
       cancelled = true;
     };
