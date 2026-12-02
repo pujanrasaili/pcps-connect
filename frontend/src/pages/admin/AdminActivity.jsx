@@ -39,7 +39,8 @@ export default function AdminActivity() {
   const { t } = useLang();
   const [entries, setEntries] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
+  const error = failure ? getErrorMessage(failure, t("Failed to load activity")) : "";
   const [group, setGroup] = useState("all");
   const [query, setQuery] = useState("");
   const debouncedQuery = useDebounce(query, 250);
@@ -48,7 +49,7 @@ export default function AdminActivity() {
     api
       .get("/admin/audit")
       .then((res) => setEntries(res.data.entries || []))
-      .catch((err) => setError(getErrorMessage(err, t("Failed to load activity"))))
+      .catch(setFailure)
       .finally(() => setLoading(false));
   }, []);
 

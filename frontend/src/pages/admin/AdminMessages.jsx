@@ -14,7 +14,8 @@ export default function AdminMessages() {
   const { t } = useLang();
   const [messages, setMessages] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
+  const error = failure ? getErrorMessage(failure, t("Failed to load messages")) : "";
   const [deleteTarget, setDeleteTarget] = useState(null);
   const [deleting, setDeleting] = useState(false);
   const [showNewOnly, setShowNewOnly] = useState(false);
@@ -25,7 +26,7 @@ export default function AdminMessages() {
     api
       .get("/admin/messages")
       .then((res) => setMessages(res.data.messages || []))
-      .catch((err) => setError(getErrorMessage(err, t("Failed to load messages"))))
+      .catch(setFailure)
       .finally(() => setLoading(false));
   }, []);
 

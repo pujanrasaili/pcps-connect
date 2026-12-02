@@ -31,7 +31,8 @@ export default function AdminOverview() {
   }, [loadAllEvents]);
   const { counts: clubRequestCounts } = useRequestCounts();
   const [users, setUsers] = useState(null);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
+  const error = failure ? getErrorMessage(failure, t("Failed to load users")) : "";
   const [report, setReport] = useState(null);
   const [insights, setInsights] = useState(null);
   const [week, setWeek] = useState(null);
@@ -41,7 +42,7 @@ export default function AdminOverview() {
     api
       .get("/admin/users")
       .then((res) => setUsers(res.data.users || []))
-      .catch((err) => setError(getErrorMessage(err, t("Failed to load users"))));
+      .catch(setFailure);
     // The report is a nice-to-have; if it fails the rest of the page still works.
     api
       .get("/admin/attendance-report")
