@@ -21,7 +21,7 @@ export default function VerifyCertificate() {
         if (cancelled) return;
         // The API answers 404 {valid:false} for anything it can't vouch for.
         if (err.response?.status === 404) setState({ status: "invalid" });
-        else setState({ status: "error", message: getErrorMessage(err, t("Couldn't check this certificate right now")) });
+        else setState({ status: "error", failure: err });
       });
     return () => {
       cancelled = true;
@@ -69,7 +69,7 @@ export default function VerifyCertificate() {
           {state.status === "error" && (
             <div className="py-10">
               <h1 className="font-display text-xl font-semibold text-slate-800 dark:text-slate-100">{t("Couldn't check this certificate")}</h1>
-              <p role="alert" className="mt-2 text-rose-700 dark:text-rose-400">{state.message}</p>
+              <p role="alert" className="mt-2 text-rose-700 dark:text-rose-400">{getErrorMessage(state.failure, t("Couldn't check this certificate right now"))}</p>
             </div>
           )}
 

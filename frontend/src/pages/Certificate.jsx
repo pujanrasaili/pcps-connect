@@ -16,19 +16,20 @@ export default function Certificate({ volunteer = false }) {
   const { t } = useLang();
   const { id } = useParams();
   const [certificate, setCertificate] = useState(null);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
 
   useEffect(() => {
     let cancelled = false;
     api
       .get(volunteer ? `/events/${id}/volunteers/certificate` : `/registrations/${id}/certificate`)
       .then((res) => !cancelled && setCertificate(res.data.certificate))
-      .catch((err) => !cancelled && setError(getErrorMessage(err, t("Couldn't load this certificate"))));
+      .catch((err) => !cancelled && setFailure(err));
     return () => {
       cancelled = true;
     };
   }, [id, volunteer]);
 
+  const error = failure ? getErrorMessage(failure, t("Couldn't load this certificate")) : "";
   if (error) {
     return (
       <main className="mx-auto max-w-md px-4 py-20 text-center">

@@ -13,19 +13,20 @@ import { useLang } from "../context/LanguageContext";
 export default function ActivityRecord() {
   const { t } = useLang();
   const [record, setRecord] = useState(null);
-  const [error, setError] = useState("");
+  const [failure, setFailure] = useState(null);
 
   useEffect(() => {
     let cancelled = false;
     api
       .get("/registrations/record")
       .then((res) => !cancelled && setRecord(res.data.record))
-      .catch((err) => !cancelled && setError(getErrorMessage(err, t("Couldn't load your activity record"))));
+      .catch((err) => !cancelled && setFailure(err));
     return () => {
       cancelled = true;
     };
   }, []);
 
+  const error = failure ? getErrorMessage(failure, t("Couldn't load your activity record")) : "";
   if (error) {
     return (
       <main className="mx-auto max-w-md px-4 py-20 text-center">
