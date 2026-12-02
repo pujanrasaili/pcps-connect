@@ -6,6 +6,7 @@ What changed in PCPS Connect, newest first. This lists changes people notice; th
 
 - **Messages switch language straight away.** Error messages such as "Failed to load users" were translated when the request failed, so switching language afterwards left the old language on screen. They are now translated when shown, on the admin pages, the certificate pages, the activity record, the check-in code and the club stats pop-up.
 - **Code cleanup.** Nine "missing dependency" lint hints are gone, and the admin Users and Check-in pages now load through stable functions instead of ones re-created on every render. No visible change.
+- **Admin code split.** The 740-line admin controller is now three files (users, events and registrations, reports and club leaders) behind the same routes. Nothing changes for anyone using the site.
 
 ## 1 December 2026: very long names
 
