@@ -8,6 +8,7 @@ What changed in PCPS Connect, newest first. This lists changes people notice; th
 - **Code cleanup.** Nine "missing dependency" lint hints are gone, and the admin Users and Check-in pages now load through stable functions instead of ones re-created on every render. No visible change.
 - **Admin code split.** The 740-line admin controller is now three files (users, events and registrations, reports and club leaders) behind the same routes. Nothing changes for anyone using the site.
 - **Account code split.** The 630-line sign-in controller is now four files (sign-in and email checks, the account itself, passwords, and the pieces they share) behind the same routes.
+- **Event form split out.** The add / edit event form is now its own component instead of 215 lines inside the Manage Events page. It looks and works the same.
 
 ## 1 December 2026: very long names
 
