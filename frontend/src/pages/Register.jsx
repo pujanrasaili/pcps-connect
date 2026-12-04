@@ -6,6 +6,7 @@ import { useAuth } from "../context/AuthContext";
 import { useToast } from "../context/ToastContext";
 import { useLang } from "../context/LanguageContext";
 import Button from "../components/Button";
+import KeepExploring from "../components/KeepExploring";
 import RegistrationDone from "../components/RegistrationDone";
 import logo from "../assets/images/pcps-shield.webp";
 
@@ -203,10 +204,11 @@ export default function Register() {
 
           <p className="text-center text-sm text-slate-500 dark:text-slate-400">
             {t("Already have an account?")}{" "}
-            <Link to="/login" className="font-semibold text-primary-600 dark:text-primary-300">
+            <Link to="/login" replace className="font-semibold text-primary-600 dark:text-primary-300">
               {t("Log in")}
             </Link>
           </p>
+          <KeepExploring />
         </form>
       </div>
     </div>
