@@ -32,15 +32,15 @@ export const ne = {
   "Help & FAQ": "सहयोग र बारम्बार सोधिने प्रश्न",
   "Terms of Use": "प्रयोगका सर्तहरू",
   "Privacy Policy": "गोपनीयता नीति",
-  "Patan College of Professional Studies. PCPS Connect — Club & Event Management System.":
-    "पाटन कलेज अफ प्रोफेसनल स्टडिज। पीसीपीएस कनेक्ट — क्लब तथा कार्यक्रम व्यवस्थापन प्रणाली।",
+  "Patan College of Professional Studies. PCPS Connect: Club & Event Management System.":
+    "पाटन कलेज अफ प्रोफेसनल स्टडिज। पीसीपीएस कनेक्ट: क्लब तथा कार्यक्रम व्यवस्थापन प्रणाली।",
 
   // Home: hero
   "Patan College of Professional Studies": "पाटन कलेज अफ प्रोफेसनल स्टडिज",
   "Where PCPS students": "जहाँ पीसीपीएसका विद्यार्थीहरू",
   "learn, lead,": "सिक्छन्, नेतृत्व गर्छन्,",
   "and belong.": "र आफ्नोपन महसुस गर्छन्।",
-  "Discover clubs that match your passion, register for events in seconds, and track every step of your campus journey — all in one place.":
+  "Discover clubs that match your passion, register for events in seconds, and track every step of your campus journey, all in one place.":
     "आफ्नो रुचिसँग मिल्ने क्लबहरू फेला पार्नुहोस्, केही सेकेन्डमै कार्यक्रमहरूमा दर्ता गर्नुहोस्, र आफ्नो क्याम्पस यात्राको हरेक पाइला एकै ठाउँमा हेर्नुहोस्।",
   "PCPS College campus building": "पीसीपीएस कलेजको क्याम्पस भवन",
   "Explore Clubs": "क्लबहरू हेर्नुहोस्",
@@ -54,12 +54,12 @@ export const ne = {
   "On Campus": "क्याम्पसमा",
   "Life at PCPS": "पीसीपीएसको जीवन",
   "Fests, workshops, and open-air showcases": "महोत्सव, कार्यशाला र खुला आकाशमुनिका प्रदर्शनीहरू",
-  "Clubs bring the courtyard to life throughout the year — from art showcases to tech demos.":
-    "क्लबहरूले वर्षभरि चोकलाई जीवन्त बनाउँछन् — कला प्रदर्शनीदेखि प्रविधि प्रदर्शनसम्म।",
+  "Clubs bring the courtyard to life throughout the year, from art showcases to tech demos.":
+    "क्लबहरूले वर्षभरि चोकलाई जीवन्त बनाउँछन्, कला प्रदर्शनीदेखि प्रविधि प्रदर्शनसम्म।",
   "Watch the full PCPS campus reel": "पीसीपीएस क्याम्पसको पूरा भिडियो हेर्नुहोस्",
   "Watch: A day at PCPS": "हेर्नुहोस्: पीसीपीएसमा एक दिन",
-  "Classes, clubs, and campus moments — click to watch in full.":
-    "कक्षा, क्लब र क्याम्पसका पलहरू — पूरा हेर्न क्लिक गर्नुहोस्।",
+  "Classes, clubs, and campus moments. Click to watch in full.":
+    "कक्षा, क्लब र क्याम्पसका पलहरू। पूरा हेर्न क्लिक गर्नुहोस्।",
   "Get Involved": "सहभागी बन्नुहोस्",
   "Featured Clubs": "विशेष क्लबहरू",
   "View all clubs": "सबै क्लबहरू हेर्नुहोस्",
@@ -119,8 +119,8 @@ export const ne = {
   // Clubs page
   "Student Life": "विद्यार्थी जीवन",
   "Explore PCPS Clubs": "पीसीपीएस क्लबहरू अन्वेषण गर्नुहोस्",
-  "Find your community — from coding sprints to sports leagues and creative pursuits.":
-    "आफ्नो समुदाय फेला पार्नुहोस् — कोडिङ प्रतियोगितादेखि खेलकुद लिग र सिर्जनात्मक रुचिहरूसम्म।",
+  "Find your community, from coding sprints to sports leagues and creative pursuits.":
+    "आफ्नो समुदाय फेला पार्नुहोस्, कोडिङ प्रतियोगितादेखि खेलकुद लिग र सिर्जनात्मक रुचिहरूसम्म।",
   "Search by name, topic or category...": "नाम, विषय वा वर्गबाट खोज्नुहोस्...",
   "Only clubs I've joined": "मैले सामेल भएका क्लब मात्र",
   "Sort by": "क्रमबद्ध गर्नुहोस्",
@@ -140,8 +140,8 @@ export const ne = {
 
   // Events page
   "What's Happening": "के हुँदैछ",
-  "Workshops, contests, and seminars hosted by PCPS clubs — register in a couple of clicks.":
-    "पीसीपीएस क्लबहरूले आयोजना गर्ने कार्यशाला, प्रतियोगिता र सेमिनारहरू — केही क्लिकमै दर्ता गर्नुहोस्।",
+  "Workshops, contests, and seminars hosted by PCPS clubs. Register in a couple of clicks.":
+    "पीसीपीएस क्लबहरूले आयोजना गर्ने कार्यशाला, प्रतियोगिता र सेमिनारहरू। केही क्लिकमै दर्ता गर्नुहोस्।",
   All: "सबै",
   Upcoming: "आगामी",
   "This week": "यो हप्ता",
@@ -192,13 +192,13 @@ export const ne = {
   "Address": "ठेगाना",
   "PCPS College, Kandevatasthan, Lalitpur, Nepal": "PCPS कलेज, कान्देवटस्थान, ललितपुर, नेपाल",
   "Phone": "फोन",
-  "Events — Rishika Dahal (College Events Head)": "कार्यक्रम — Rishika Dahal (कलेज कार्यक्रम प्रमुख)",
-  "Admission — Pramila Ghimire (Admission Manager)": "भर्ना — Pramila Ghimire (भर्ना व्यवस्थापक)",
+  "Events: Rishika Dahal (College Events Head)": "कार्यक्रम: Rishika Dahal (कलेज कार्यक्रम प्रमुख)",
+  "Admission: Pramila Ghimire (Admission Manager)": "भर्ना: Pramila Ghimire (भर्ना व्यवस्थापक)",
   "Office Hours": "कार्यालय समय",
   "Sun – Fri, 9:00 AM – 5:00 PM": "आइतबार – शुक्रबार, बिहान 9:00 – साँझ 5:00",
   "PCPS College Location": "PCPS कलेजको स्थान",
   "Get directions on Google Maps": "गुगल म्यापमा बाटो हेर्नुहोस्",
-  "Message sent — we'll reply to the email address you gave.": "सन्देश पठाइयो — तपाईंले दिनुभएको इमेल ठेगानामा हामी जवाफ दिनेछौं।",
+  "Message sent. We'll reply to the email address you gave.": "सन्देश पठाइयो। तपाईंले दिनुभएको इमेल ठेगानामा हामी जवाफ दिनेछौं।",
   "Subject": "विषय",
   "Message": "सन्देश",
   "Send message": "सन्देश पठाउनुहोस्",
@@ -274,7 +274,7 @@ export const ne = {
   "Unregister from {title}": "{title} बाट दर्ता रद्द गर्नुहोस्",
   "Unregister": "दर्ता रद्द गर्नुहोस्",
   "No upcoming registrations yet. Browse events to find something you like.": "अहिलेसम्म कुनै आगामी दर्ता छैन। कार्यक्रमहरू हेरेर मन पर्ने खोज्नुहोस्।",
-  "No data yet — register for an event to see your stats.": "अहिलेसम्म डेटा छैन — तथ्याङ्क हेर्न कुनै कार्यक्रममा दर्ता गर्नुहोस्।",
+  "No data yet. Register for an event to see your stats.": "अहिलेसम्म डेटा छैन। तथ्याङ्क हेर्न कुनै कार्यक्रममा दर्ता गर्नुहोस्।",
   "Dashboard menu": "ड्यासबोर्ड मेनु",
   "{n} event": "{n} कार्यक्रम",
   "{n} events": "{n} कार्यक्रम",
@@ -423,7 +423,7 @@ export const ne = {
   "Favorite club": "मनपर्ने क्लब",
   "Leave {name}": "{name} छोड्नुहोस्",
   "Leave club": "क्लब छोड्नुहोस्",
-  "You haven't joined any clubs yet — browse the clubs and join one to see it here.": "तपाईं अहिलेसम्म कुनै क्लबमा सहभागी हुनुभएको छैन — क्लबहरू हेरेर एउटामा सहभागी हुनुहोस्, यहाँ देखिनेछ।",
+  "You haven't joined any clubs yet. Browse the clubs and join one to see it here.": "तपाईं अहिलेसम्म कुनै क्लबमा सहभागी हुनुभएको छैन। क्लबहरू हेरेर एउटामा सहभागी हुनुहोस्, यहाँ देखिनेछ।",
   "Event History": "कार्यक्रम इतिहास",
   "Attended": "सहभागी भएको",
   "Edit rating": "मूल्याङ्कन बदल्नुहोस्",
@@ -701,7 +701,7 @@ export const ne = {
   "Add and check in": "थपेर चेक-इन गर्नुहोस्",
   "They are registered and marked attended straight away. The event's capacity still applies.": "उनीहरूलाई तुरुन्तै दर्ता गरी सहभागी चिन्ह लगाइन्छ। कार्यक्रमको क्षमता अझै लागू हुन्छ।",
   "Failed to send message": "सन्देश पठाउन सकिएन",
-  "Message members — {name}": "सदस्यहरूलाई सन्देश — {name}",
+  "Message members: {name}": "सदस्यहरूलाई सन्देश: {name}",
   "Message to everyone who joined this club": "यो क्लबमा सहभागी हुने सबैलाई सन्देश",
   "(up to {n})": "({n} सम्म)",
   "e.g. This week's meeting is moved to Friday, 3 PM, Room B2.": "जस्तै: यस हप्ताको बैठक शुक्रबार, दिउँसो 3 बजे, कोठा B2 मा सारिएको छ।",
@@ -797,7 +797,7 @@ export const ne = {
   "Approve each person who joins": "सामेल हुने प्रत्येक व्यक्तिलाई स्वीकृत गर्नुहोस्",
   "Students send a request; the club's leaders or an admin accept or decline it. Unticking later lets everyone waiting in.": "विद्यार्थीले अनुरोध पठाउँछन्; क्लबका नेता वा एडमिनले स्वीकार वा अस्वीकार गर्छन्। पछि यो हटाएमा पर्खिरहेका सबैलाई भित्र पठाइन्छ।",
   "Create club": "क्लब बनाउनुहोस्",
-  "Club leaders — {name}": "क्लब नेताहरू — {name}",
+  "Club leaders: {name}": "क्लब नेताहरू: {name}",
   "Leaders can create and manage events for this club, see who registered, mark attendance and check students in. They can't touch anything else.": "नेताहरूले यस क्लबका कार्यक्रम बनाउन र व्यवस्थापन गर्न, को दर्ता भए हेर्न, उपस्थिति चिन्ह लगाउन र विद्यार्थीको चेक-इन गर्न सक्छन्। अरू कुनै कुरा छुन सक्दैनन्।",
   "No leaders yet.": "अहिलेसम्म कुनै नेता छैन।",
   "Remove {name} as leader": "{name} लाई नेताबाट हटाउनुहोस्",
@@ -876,7 +876,7 @@ export const ne = {
   "Declined -- the student has been emailed.": "अस्वीकृत भयो -- विद्यार्थीलाई इमेल पठाइयो।",
   "Failed to update the request": "अनुरोध अपडेट गर्न सकिएन",
   "Failed to update attendance": "उपस्थिति अपडेट गर्न सकिएन",
-  "Attendees — {title}": "सहभागीहरू — {title}",
+  "Attendees: {title}": "सहभागीहरू: {title}",
   "No one has registered for this event yet.": "यो कार्यक्रममा अहिलेसम्म कसैले दर्ता गरेका छैनन्।",
   "{done}/{total} marked attended · tap a student to toggle": "{done}/{total} उपस्थित चिन्ह लगाइयो · बदल्न विद्यार्थीमा थिच्नुहोस्",
   "Message everyone": "सबैलाई सन्देश",
@@ -912,7 +912,7 @@ export const ne = {
   "{name} is now a member.": "{name} अब सदस्य हुनुभयो।",
   "Declined {name}.": "{name} को अनुरोध अस्वीकार गरियो।",
   "Could not save that decision": "त्यो निर्णय सुरक्षित गर्न सकिएन",
-  "Members — {name}": "सदस्यहरू — {name}",
+  "Members: {name}": "सदस्यहरू: {name}",
   "Requests to join": "सहभागी हुने अनुरोधहरू",
   "{n} student waiting for your decision": "{n} जना विद्यार्थी तपाईंको निर्णयको प्रतीक्षामा",
   "{n} students waiting for your decision": "{n} जना विद्यार्थी तपाईंको निर्णयको प्रतीक्षामा",
@@ -986,7 +986,7 @@ export const ne = {
   "{weekday}, {month} {day}": "{weekday}, {month} {day}",
   "Video player": "भिडियो प्लेयर",
   "Close video": "भिडियो बन्द गर्नुहोस्",
-  "Waking up the server — PCPS Connect runs on free hosting, so the first load after a quiet spell can take up to a minute. Thanks for your patience!": "सर्भर ब्युँझाउँदै — PCPS Connect निःशुल्क होस्टिङमा चल्छ, त्यसैले केही समय प्रयोग नभएपछि पहिलो लोड हुन एक मिनेटसम्म लाग्न सक्छ। धैर्य गरिदिनुभएकोमा धन्यवाद!",
+  "Waking up the server. PCPS Connect runs on free hosting, so the first load after a quiet spell can take up to a minute. Thanks for your patience!": "सर्भर ब्युँझाउँदै। PCPS Connect निःशुल्क होस्टिङमा चल्छ, त्यसैले केही समय प्रयोग नभएपछि पहिलो लोड हुन एक मिनेटसम्म लाग्न सक्छ। धैर्य गरिदिनुभएकोमा धन्यवाद!",
   "Can't reach the server right now": "अहिले सर्भरमा पुग्न सकिएन",
   "We couldn't check your login. The server may be waking up or your connection dropped. You are not logged out; give it a moment and try again.": "हामीले तपाईंको लगइन जाँच गर्न सकेनौं। सर्भर ब्युँझिँदै छ वा तपाईंको इन्टरनेट गएको हुन सक्छ। तपाईं लगआउट हुनुभएको छैन; केही क्षण पर्खेर फेरि प्रयास गर्नुहोस्।",
   "Jan": "जन",
@@ -1399,7 +1399,7 @@ export const ne = {
   "Failed to load the link": "लिङ्क लोड गर्न सकिएन",
   "Failed to save the link": "लिङ्क सुरक्षित गर्न सकिएन",
   "Stats": "तथ्यांक",
-  "Stats — {name}": "तथ्यांक — {name}",
+  "Stats: {name}": "तथ्यांक: {name}",
   "Couldn't load the club stats": "क्लबको तथ्यांक लोड गर्न सकिएन",
   "Failed to fetch the club stats": "क्लबको तथ्यांक ल्याउन सकिएन",
   "Members": "सदस्यहरू",
@@ -1525,7 +1525,7 @@ export const ne = {
   "{v} of {m} members voted": "{m} सदस्यमध्ये {v} जनाले मत दिए",
   "No polls yet": "अहिलेसम्म कुनै मतदान छैन",
   "Poll closing soon in {club}: {question}": "{club} मा मतदान चाँडै बन्द हुँदैछ: {question}",
-  "PCPS Club & Event Management System — explore clubs, discover events, and manage your participation at Patan College of Professional Studies.": "PCPS क्लब तथा कार्यक्रम व्यवस्थापन प्रणाली — पाटन कलेज अफ प्रोफेसनल स्टडिजमा क्लबहरू हेर्नुहोस्, कार्यक्रमहरू खोज्नुहोस् र आफ्नो सहभागिता व्यवस्थापन गर्नुहोस्।",
+  "PCPS Club & Event Management System: explore clubs, discover events, and manage your participation at Patan College of Professional Studies.": "PCPS क्लब तथा कार्यक्रम व्यवस्थापन प्रणाली: पाटन कलेज अफ प्रोफेसनल स्टडिजमा क्लबहरू हेर्नुहोस्, कार्यक्रमहरू खोज्नुहोस् र आफ्नो सहभागिता व्यवस्थापन गर्नुहोस्।",
   "Browse the student clubs at Patan College of Professional Studies, see what each one does and join the ones you like.": "पाटन कलेज अफ प्रोफेसनल स्टडिजका विद्यार्थी क्लबहरू हेर्नुहोस्, प्रत्येकले के गर्छ हेर्नुहोस् र मन परेकामा सामेल हुनुहोस्।",
   "Upcoming and past events from the clubs at Patan College of Professional Studies. Find something to join and register in a tap.": "पाटन कलेज अफ प्रोफेसनल स्टडिजका क्लबहरूका आगामी र विगतका कार्यक्रमहरू। सामेल हुने कुरा खोज्नुहोस् र एक ट्यापमै दर्ता गर्नुहोस्।",
   "Send a message to the PCPS Connect team at Patan College of Professional Studies.": "पाटन कलेज अफ प्रोफेसनल स्टडिजको PCPS Connect टोलीलाई सन्देश पठाउनुहोस्।",
