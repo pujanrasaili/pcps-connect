@@ -1,4 +1,4 @@
-# PCPS Connect — Club & Event Management System
+# PCPS Connect: Club & Event Management System
 
 A full MERN stack web application built for Patan College of Professional
 Studies (PCPS), letting students explore clubs, discover events, register
@@ -10,7 +10,7 @@ accounts.
 **API:** https://pcps-connect-backend.onrender.com
 
 > The backend runs on a free hosting tier, so the very first request after
-> a period of inactivity can take 30-60 seconds to wake up — this is
+> a period of inactivity can take 30-60 seconds to wake up. This is
 > expected, not a bug.
 
 ## Screenshots
@@ -83,7 +83,7 @@ pcps-connect/
 - Events can require organiser approval ("Approve each person who joins" when creating an event): students send a request instead of being confirmed, a seat is held for them, and the organiser approves or declines from the attendee list (admins and the hosting clubs' leaders get a bell message when a request arrives); the student is emailed either way and only approved students get the QR code, calendar links and reminders
 - Admins can email a message to all members of a club from Admin → Clubs (members who turned off club updates are skipped)
 - Site announcement: admins publish (or remove) a short banner shown at the top of every page from Admin → Overview ("Information" or "Important" style); visitors can close it, and an edited announcement shows again. Changes are written to the activity log
-- Admins can approve every pending sign-up at once ("Approve all" on the Pending filter, respects search) — each person is emailed and it's logged as one activity entry
+- Admins can approve every pending sign-up at once ("Approve all" on the Pending filter, respects search). Each person is emailed and it's logged as one activity entry
 - Admin → Users can be filtered by approval status (pending / approved / rejected, with counts) and searched by student ID
 - Admins can mark a student's email as verified by hand ("Mark verified" on an Unverified row, after a confirmation, recorded in the activity log) when the verification email never arrived; it does not approve the account
 - Admin → Users can export the current (filtered) list of students as an Excel-safe CSV (including the language each student's emails are sent in)
@@ -207,7 +207,7 @@ pcps-connect/
 - Repeating events: when creating an event, "Repeat" (every week or every two weeks, 2 to 12 events) creates the whole series at once at the same time of day; each one is a normal event with its own seats, sign-ups and ratings that can be edited or deleted separately, and a registration deadline keeps the same distance before every date. Club members are emailed about the first one only
 - QR check-in: each registered student has a personal QR code; an organiser scans it with a normal phone camera and the student is marked as attended (codes are signed, so they can't be forged)
 - Admins can email everyone registered for an event (venue change, what to bring) straight from its attendee list
-- Club leaders: an admin can name up to 10 students as leaders of a club (Admin → Clubs → leaders icon). Leaders get a limited panel to create/edit/delete only their own club's events, see registrants, mark attendance, check students in by QR, message their registrants and club members, and see turnout and ratings for their clubs' past events — nothing else (no users, other clubs or activity log); enforced on the server
+- Club leaders: an admin can name up to 10 students as leaders of a club (Admin → Clubs → leaders icon). Leaders get a limited panel to create/edit/delete only their own club's events, see registrants, mark attendance, check students in by QR, message their registrants and club members, and see turnout and ratings for their clubs' past events, nothing else (no users, other clubs or activity log); enforced on the server
 - Event photos: an admin or the event's club leader can add up to 8 photos to an event (big phone photos are shrunk automatically before upload) from the event page; everyone sees them as a gallery, and organisers can remove them (both are recorded in the activity log)
 - Contact form messages are saved (kept 180 days, deleted with the sender's account) and listed for admins under Admin → Messages with Reply, Mark handled and Delete; admins get a bell notification for each new message, and the email still goes out as before
 - Activity log of admin actions (role changes, approvals/rejections, event and club creates, edits and deletions) with who did them, kept for a year; filter it by people / events / clubs or search by name
@@ -231,7 +231,7 @@ pcps-connect/
 - Organisers' email addresses are never in the public events list; the event page shows the organiser's email only to logged-in students (guests see a "Log in to see their contact email" hint)
 - Malformed ids in links or requests (e.g. `/api/events/abc`) get a clean 404 instead of a database error, and auth endpoints reject non-text input with a 400
 - Role-based authorization enforced server-side on every protected route, not just hidden in the UI
-- Admin role can only ever be granted by an existing admin through the admin panel — never self-assigned at registration
+- Admin role can only ever be granted by an existing admin through the admin panel, never self-assigned at registration
 - User-supplied input (names, contact form) is HTML-escaped before being placed in outgoing emails
 - Backend trusts exactly one reverse-proxy hop (Render's) so rate limiting keys on the real visitor IP, not the proxy's
 - Health check: `GET /api/health` returns 200 when the database is connected and 503 otherwise. Point a free uptime monitor (e.g. UptimeRobot, every 5 minutes) at it to know when the site is down and to stop the free Render tier from sleeping. Without a monitor, the "Keep Warm" GitHub Actions job does the same for the daytime in Nepal: it is off until you add a repository variable `KEEP_WARM_URL` (Settings > Secrets and variables > Actions > Variables) set to `https://<your-api>.onrender.com/api/health`; it visits every 10 minutes between 05:45 and 23:35 Nepal time and sleeps overnight to save the free instance hours
@@ -371,7 +371,7 @@ A backup contains students' personal details and password hashes, so keep it pri
 ## Future Improvements
 
 - True Google Workspace-restricted sign-in (PCPS's student email is hosted
-  on Google Workspace — a real "Sign in with Google" limited to the
+  on Google Workspace, so a real "Sign in with Google" limited to the
   @patancollege.edu.np domain is possible, but requires coordination with
   PCPS IT and Google's app verification process for production use)
 
