@@ -33,7 +33,7 @@ for (const lang of ["en", "ne"]) {
     await page.goto("/contact");
     await fill(page);
     await page.locator("form button[type=submit]").click();
-    await expect(page.getByText(lang === "en" ? "Message sent — we'll reply to the email address you gave." : "सन्देश पठाइयो — तपाईंले दिनुभएको इमेल ठेगानामा हामी जवाफ दिनेछौं।")).toBeVisible();
+    await expect(page.getByText(lang === "en" ? "Message sent. We'll reply to the email address you gave." : "सन्देश पठाइयो। तपाईंले दिनुभएको इमेल ठेगानामा हामी जवाफ दिनेछौं।")).toBeVisible();
     expect(sent).toHaveLength(1);
     expect(sent[0]).toMatchObject({ name: "Maya Tamang", email: "maya@example.com", subject: "Venue question", message: "Is the hall open on Friday evening?" });
     await expect(page.locator("#c-name")).toHaveValue("");

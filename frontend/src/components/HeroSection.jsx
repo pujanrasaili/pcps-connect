@@ -75,7 +75,7 @@ export default function HeroSection() {
               {t("learn, lead,")} {t("and belong.")}
             </h1>
             <p className="mt-5 max-w-lg text-slate-200">
-              {t("Discover clubs that match your passion, register for events in seconds, and track every step of your campus journey — all in one place.")}
+              {t("Discover clubs that match your passion, register for events in seconds, and track every step of your campus journey, all in one place.")}
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link to="/clubs" className="btn-on-dark">

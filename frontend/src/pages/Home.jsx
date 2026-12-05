@@ -86,7 +86,7 @@ export default function Home() {
                     {t("Fests, workshops, and open-air showcases")}
                   </p>
                   <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-                    {t("Clubs bring the courtyard to life throughout the year — from art showcases to tech demos.")}
+                    {t("Clubs bring the courtyard to life throughout the year, from art showcases to tech demos.")}
                   </p>
                 </div>
               </div>
@@ -125,7 +125,7 @@ export default function Home() {
                     {t("Watch: A day at PCPS")}
                   </p>
                   <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-                    {t("Classes, clubs, and campus moments — click to watch in full.")}
+                    {t("Classes, clubs, and campus moments. Click to watch in full.")}
                   </p>
                 </div>
               </div>

@@ -126,7 +126,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-slate-100 py-5 text-center text-xs text-slate-500 dark:text-slate-400 dark:border-slate-800">
-        © {year} {t("Patan College of Professional Studies. PCPS Connect — Club & Event Management System.")}
+        © {year} {t("Patan College of Professional Studies. PCPS Connect: Club & Event Management System.")}
       </div>
     </footer>
   );

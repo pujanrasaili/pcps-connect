@@ -179,7 +179,7 @@ export default function Clubs() {
             {t("Explore PCPS Clubs")}
           </h1>
           <p className="mt-3 hidden max-w-xl text-slate-500 dark:text-slate-400 sm:block">
-            {t("Find your community — from coding sprints to sports leagues and creative pursuits.")}
+            {t("Find your community, from coding sprints to sports leagues and creative pursuits.")}
           </p>
         </div>
 

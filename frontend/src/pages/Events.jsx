@@ -144,7 +144,7 @@ export default function Events() {
             {t("Events")}
           </h1>
           <p className="mt-3 hidden max-w-xl text-slate-500 dark:text-slate-400 sm:block">
-            {t("Workshops, contests, and seminars hosted by PCPS clubs — register in a couple of clicks.")}
+            {t("Workshops, contests, and seminars hosted by PCPS clubs. Register in a couple of clicks.")}
           </p>
         </div>
 

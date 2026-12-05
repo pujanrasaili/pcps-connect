@@ -60,8 +60,8 @@ export default function Contact() {
           <div className="space-y-4">
             <ContactRow icon={FaMapMarkerAlt} title={t("Address")} text={t("PCPS College, Kandevatasthan, Lalitpur, Nepal")} />
             <ContactRow icon={FaPhoneAlt} title={t("Phone")} text="01-5181198" />
-            <ContactRow icon={FaUserTie} title={t("Events — Rishika Dahal (College Events Head)")} text="9801102247" />
-            <ContactRow icon={FaUserTie} title={t("Admission — Pramila Ghimire (Admission Manager)")} text="9801102235" />
+            <ContactRow icon={FaUserTie} title={t("Events: Rishika Dahal (College Events Head)")} text="9801102247" />
+            <ContactRow icon={FaUserTie} title={t("Admission: Pramila Ghimire (Admission Manager)")} text="9801102235" />
             <ContactRow icon={FaClock} title={t("Office Hours")} text={t("Sun – Fri, 9:00 AM – 5:00 PM")} />
 
             <div className="card-surface overflow-hidden">
@@ -86,7 +86,7 @@ export default function Contact() {
             <div role="status">
               {sent && (
                 <div className="mb-5 flex items-start gap-2 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 px-4 py-3 text-sm font-medium text-emerald-700 dark:text-emerald-400">
-                  <FaCheckCircle className="mt-0.5 shrink-0" aria-hidden="true" /> {t("Message sent — we'll reply to the email address you gave.")}
+                  <FaCheckCircle className="mt-0.5 shrink-0" aria-hidden="true" /> {t("Message sent. We'll reply to the email address you gave.")}
                 </div>
               )}
             </div>

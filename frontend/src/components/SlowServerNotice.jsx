@@ -13,7 +13,7 @@ export default function SlowServerNotice() {
   return (
     <div role="status" className="print:hidden border-b border-amber-200 bg-amber-50 px-4 py-2.5 text-center text-sm text-amber-800 dark:border-amber-900/50 dark:bg-amber-900/20 dark:text-amber-300">
       <FaHourglassHalf className="mr-2 inline align-[-2px]" aria-hidden="true" />
-      {t("Waking up the server — PCPS Connect runs on free hosting, so the first load after a quiet spell can take up to a minute. Thanks for your patience!")}
+      {t("Waking up the server. PCPS Connect runs on free hosting, so the first load after a quiet spell can take up to a minute. Thanks for your patience!")}
     </div>
   );
 }
