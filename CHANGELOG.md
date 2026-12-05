@@ -2,6 +2,10 @@
 
 What changed in PCPS Connect, newest first. This lists changes people notice; the full history is in `git log`.
 
+## 5 December 2026: plainer wording
+
+- **Fewer long dashes.** Pop-up titles now read "Stats: Coding Club" instead of "Stats — Coding Club", and sentences that used a long dash in the middle now use a full stop or a comma ("No data yet. Register for an event to see your stats."). The same change is made in the Nepali text, the page description shown in search results and link previews, and the sample data used by the seed script. Only wording changed.
+
 ## 4 December 2026: a way back from the log in page
 
 - **Not now, keep exploring.** Someone who presses Join Club without being logged in lands on the log in form with no way back except the browser button. The log in and sign up forms now have a link under them that returns to the page they came from (the club they were looking at), or to the home page if they opened the form directly. Switching between log in and sign up no longer adds a step to the browser history, so the link still returns to the original page.
