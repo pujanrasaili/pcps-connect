@@ -7,7 +7,7 @@ const club = { _id: "a".repeat(24), name: "Coding Club", description: "Short.", 
 test("a club's search description prefers the long text, falls back, and stays short", () => {
   assert.equal(clubMetaDescription(club), "We build things together every Friday.");
   assert.equal(clubMetaDescription({ ...club, longDescription: "" }), "Short.");
-  assert.match(clubMetaDescription({ name: "Chess Club" }), /^Chess Club — a student club/);
+  assert.match(clubMetaDescription({ name: "Chess Club" }), /^Chess Club is a student club/);
   const long = clubMetaDescription({ ...club, longDescription: "word ".repeat(100) });
   assert.ok(long.length <= 160 && long.endsWith("…"));
   assert.equal(clubMetaDescription(null), null);

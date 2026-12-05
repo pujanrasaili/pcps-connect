@@ -69,7 +69,7 @@ export function canonicalForPath(pathname) {
 // Short search-result descriptions for the public pages; other pages keep the
 // site-wide one from index.html.
 export const DEFAULT_DESCRIPTION =
-  "PCPS Club & Event Management System — explore clubs, discover events, and manage your participation at Patan College of Professional Studies.";
+  "PCPS Club & Event Management System: explore clubs, discover events, and manage your participation at Patan College of Professional Studies.";
 export const DESCRIPTIONS = {
   "/clubs": "Browse the student clubs at Patan College of Professional Studies, see what each one does and join the ones you like.",
   "/events": "Upcoming and past events from the clubs at Patan College of Professional Studies. Find something to join and register in a tap.",

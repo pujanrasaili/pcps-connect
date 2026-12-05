@@ -7,7 +7,7 @@ const oneLine = (text) => String(text || "").replace(/\s+/g, " ").trim();
 
 export function clubMetaDescription(club) {
   if (!club?.name) return null;
-  const text = oneLine(club.longDescription || club.description) || `${club.name} — a student club at Patan College of Professional Studies.`;
+  const text = oneLine(club.longDescription || club.description) || `${club.name} is a student club at Patan College of Professional Studies.`;
   if (text.length <= MAX) return text;
   const cut = text.slice(0, MAX - 1);
   return cut.slice(0, cut.lastIndexOf(" ") > 60 ? cut.lastIndexOf(" ") : cut.length).replace(/[\s.,;:]+$/, "") + "…";
