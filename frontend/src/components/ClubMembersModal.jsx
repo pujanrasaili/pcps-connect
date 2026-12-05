@@ -87,7 +87,7 @@ export default function ClubMembersModal({ club, onClose }) {
   const visible = filterMembers(members, search);
 
   return (
-    <Modal isOpen={!!club} onClose={onClose} title={t("Members — {name}", { name: club?.name || "" })} size="lg">
+    <Modal isOpen={!!club} onClose={onClose} title={t("Members: {name}", { name: club?.name || "" })} size="lg">
       {requests.length > 0 && (
         <section className="mb-4 rounded-xl border border-amber-200 bg-amber-50 p-3 dark:border-amber-800 dark:bg-amber-900/20" aria-label={t("Requests to join")}>
           <p className="mb-2 text-sm font-semibold text-amber-900 dark:text-amber-200">

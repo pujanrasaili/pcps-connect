@@ -420,7 +420,7 @@ export default function AdminClubs() {
       <ClubMessageModal club={messageTarget} onClose={() => setMessageTarget(null)} />
       <ClubMembersModal club={membersTarget} onClose={() => { setMembersTarget(null); reloadWaiting(); }} />
 
-      <Modal isOpen={!!leadersTarget} onClose={() => setLeadersTarget(null)} title={t("Club leaders — {name}", { name: leadersTarget?.name || "" })} size="md">
+      <Modal isOpen={!!leadersTarget} onClose={() => setLeadersTarget(null)} title={t("Club leaders: {name}", { name: leadersTarget?.name || "" })} size="md">
         <div className="space-y-4">
           <p className="text-sm text-slate-500 dark:text-slate-400">
             {t("Leaders can create and manage events for this club, see who registered, mark attendance and check students in. They can't touch anything else.")}

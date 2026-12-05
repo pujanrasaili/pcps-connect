@@ -196,7 +196,7 @@ export default function AttendeesModal({ event, onClose }) {
   const averageRating = rated.length ? rated.reduce((sum, r) => sum + r.rating, 0) / rated.length : null;
 
   return (
-    <Modal isOpen={!!event} onClose={onClose} title={t("Attendees — {title}", { title: event?.title || "" })} size="lg">
+    <Modal isOpen={!!event} onClose={onClose} title={t("Attendees: {title}", { title: event?.title || "" })} size="lg">
       {event && <WalkInForm eventId={event._id} onAdded={() => loadAttendees(false)} />}
       {loading ? (
         <div className="flex justify-center py-10">

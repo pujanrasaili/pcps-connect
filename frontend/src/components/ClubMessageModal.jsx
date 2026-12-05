@@ -34,7 +34,7 @@ export default function ClubMessageModal({ club, memberCount: memberCountProp, o
   };
 
   return (
-    <Modal isOpen={!!club} onClose={onClose} title={t("Message members — {name}", { name: club?.name || "" })} size="md">
+    <Modal isOpen={!!club} onClose={onClose} title={t("Message members: {name}", { name: club?.name || "" })} size="md">
       <form onSubmit={send} className="space-y-3">
         <label className="label-field" htmlFor="club-message">
           {t("Message to everyone who joined this club")}

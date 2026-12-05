@@ -28,7 +28,7 @@ test("the Stats window shows members, joiners, events, turnout, rating and the l
   const problems = await leader(page, "en");
   await page.getByRole("button", { name: "Stats" }).click();
   const dialog = page.getByRole("dialog");
-  await expect(dialog.getByRole("heading", { name: `Stats — ${C.name}` })).toBeVisible();
+  await expect(dialog.getByRole("heading", { name: `Stats: ${C.name}` })).toBeVisible();
   await expect(dialog.getByText("members who stepped down and chose to be listed")).toBeVisible();
   await expect(dialog.getByText("Joined in the last 30 days")).toBeVisible();
   await expect(dialog.getByText("2 more than the 30 days before")).toBeVisible();

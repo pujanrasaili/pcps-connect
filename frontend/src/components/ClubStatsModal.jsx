@@ -43,7 +43,7 @@ export default function ClubStatsModal({ club, onClose }) {
   const diff = joined ? joined.current - joined.previous : 0;
 
   return (
-    <Modal isOpen={!!club} onClose={onClose} title={t("Stats — {name}", { name: club?.name || "" })} size="lg">
+    <Modal isOpen={!!club} onClose={onClose} title={t("Stats: {name}", { name: club?.name || "" })} size="lg">
       {error ? (
         <p role="alert" className="font-medium text-rose-700 dark:text-rose-400">{error}</p>
       ) : !stats ? (
