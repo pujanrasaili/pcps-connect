@@ -1,4 +1,4 @@
-# PCPS Connect — admin and operations guide
+# PCPS Connect: admin and operations guide
 
 For whoever runs the site: staff at PCPS, or whoever takes it over later.
 No coding is needed for the daily tasks. The technical sections say which
