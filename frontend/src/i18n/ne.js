@@ -195,7 +195,7 @@ export const ne = {
   "Events: Rishika Dahal (College Events Head)": "कार्यक्रम: Rishika Dahal (कलेज कार्यक्रम प्रमुख)",
   "Admission: Pramila Ghimire (Admission Manager)": "भर्ना: Pramila Ghimire (भर्ना व्यवस्थापक)",
   "Office Hours": "कार्यालय समय",
-  "Sun – Fri, 9:00 AM – 5:00 PM": "आइतबार – शुक्रबार, बिहान 9:00 – साँझ 5:00",
+  "Sun – Fri, 7:00 AM – 5:00 PM": "आइतबार – शुक्रबार, बिहान 7:00 – साँझ 5:00",
   "PCPS College Location": "PCPS कलेजको स्थान",
   "Get directions on Google Maps": "गुगल म्यापमा बाटो हेर्नुहोस्",
   "Message sent. We'll reply to the email address you gave.": "सन्देश पठाइयो। तपाईंले दिनुभएको इमेल ठेगानामा हामी जवाफ दिनेछौं।",
