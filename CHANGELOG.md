@@ -5,6 +5,7 @@ What changed in PCPS Connect, newest first. This lists changes people notice; th
 ## 6 December 2026: office hours
 
 - **Office hours corrected.** The Contact page said the office is open 9:00 AM to 5:00 PM. It opens at 7:00 AM, so both the English and Nepali text now say 7:00 AM to 5:00 PM.
+- **Tap to call.** The phone numbers on the Contact page and in the footer are now links, so on a phone one tap starts the call.
 
 ## 5 December 2026: plainer wording
 
