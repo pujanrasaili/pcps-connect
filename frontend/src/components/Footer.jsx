@@ -119,7 +119,10 @@ export default function Footer() {
               {t("PCPS College, Kandevatasthan, Lalitpur, Nepal")}
             </li>
             <li className="flex items-center gap-2.5">
-              <FaPhoneAlt className="shrink-0 text-primary-500" /> 01-5181198
+              <FaPhoneAlt className="shrink-0 text-primary-500" />
+              <a href="tel:015181198" className="hit-v hover:underline">
+                01-5181198
+              </a>
             </li>
           </ul>
         </div>
