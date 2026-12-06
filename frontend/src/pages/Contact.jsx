@@ -62,7 +62,7 @@ export default function Contact() {
             <ContactRow icon={FaPhoneAlt} title={t("Phone")} text="01-5181198" />
             <ContactRow icon={FaUserTie} title={t("Events: Rishika Dahal (College Events Head)")} text="9801102247" />
             <ContactRow icon={FaUserTie} title={t("Admission: Pramila Ghimire (Admission Manager)")} text="9801102235" />
-            <ContactRow icon={FaClock} title={t("Office Hours")} text={t("Sun – Fri, 9:00 AM – 5:00 PM")} />
+            <ContactRow icon={FaClock} title={t("Office Hours")} text={t("Sun – Fri, 7:00 AM – 5:00 PM")} />
 
             <div className="card-surface overflow-hidden">
               <iframe
