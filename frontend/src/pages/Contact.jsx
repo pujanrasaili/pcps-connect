@@ -59,9 +59,9 @@ export default function Contact() {
         <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1.3fr]">
           <div className="space-y-4">
             <ContactRow icon={FaMapMarkerAlt} title={t("Address")} text={t("PCPS College, Kandevatasthan, Lalitpur, Nepal")} />
-            <ContactRow icon={FaPhoneAlt} title={t("Phone")} text="01-5181198" />
-            <ContactRow icon={FaUserTie} title={t("Events: Rishika Dahal (College Events Head)")} text="9801102247" />
-            <ContactRow icon={FaUserTie} title={t("Admission: Pramila Ghimire (Admission Manager)")} text="9801102235" />
+            <ContactRow icon={FaPhoneAlt} title={t("Phone")} text="01-5181198" tel="015181198" />
+            <ContactRow icon={FaUserTie} title={t("Events: Rishika Dahal (College Events Head)")} text="9801102247" tel="9801102247" />
+            <ContactRow icon={FaUserTie} title={t("Admission: Pramila Ghimire (Admission Manager)")} text="9801102235" tel="9801102235" />
             <ContactRow icon={FaClock} title={t("Office Hours")} text={t("Sun – Fri, 7:00 AM – 5:00 PM")} />
 
             <div className="card-surface overflow-hidden">
@@ -169,7 +169,8 @@ export default function Contact() {
   );
 }
 
-function ContactRow({ icon: Icon, title, text }) {
+// A phone number (tel) is a link, so a phone offers to call it with one tap.
+function ContactRow({ icon: Icon, title, text, tel }) {
   return (
     <div className="card-surface flex items-center gap-4 p-4">
       <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary-50 dark:bg-primary-900/30 text-primary-600 dark:text-primary-300">
@@ -177,7 +178,16 @@ function ContactRow({ icon: Icon, title, text }) {
       </div>
       <div>
         <p className="font-medium text-slate-800 dark:text-slate-100">{title}</p>
-        <p className="text-sm text-slate-500 dark:text-slate-400">{text}</p>
+        {tel ? (
+          <a
+            href={`tel:${tel}`}
+            className="hit-v text-sm font-medium text-primary-600 hover:underline dark:text-primary-300"
+          >
+            {text}
+          </a>
+        ) : (
+          <p className="text-sm text-slate-500 dark:text-slate-400">{text}</p>
+        )}
       </div>
     </div>
   );
