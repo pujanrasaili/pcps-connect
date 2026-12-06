@@ -63,3 +63,12 @@ test("the spam-trap field is out of reach for people", async ({ page }) => {
   await expect(trap.locator("xpath=ancestor::div[@aria-hidden='true'][1]")).toHaveCount(1);
   expect((await trap.boundingBox()).x).toBeLessThan(-1000);
 });
+
+test("the phone numbers on the Contact page can be tapped to call", async ({ page }) => {
+  await setUp(page, { lang: "en" });
+  await page.goto("/contact");
+  const main = page.getByRole("main");
+  await expect(main.getByRole("link", { name: "01-5181198" })).toHaveAttribute("href", "tel:015181198");
+  await expect(main.getByRole("link", { name: "9801102247" })).toHaveAttribute("href", "tel:9801102247");
+  await expect(main.getByRole("link", { name: "9801102235" })).toHaveAttribute("href", "tel:9801102235");
+});
