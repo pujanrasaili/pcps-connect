@@ -2,6 +2,10 @@
 
 What changed in PCPS Connect, newest first. This lists changes people notice; the full history is in `git log`.
 
+## 6 December 2026: office hours
+
+- **Office hours corrected.** The Contact page said the office is open 9:00 AM to 5:00 PM. It opens at 7:00 AM, so both the English and Nepali text now say 7:00 AM to 5:00 PM.
+
 ## 5 December 2026: plainer wording
 
 - **Fewer long dashes.** Pop-up titles now read "Stats: Coding Club" instead of "Stats — Coding Club", and sentences that used a long dash in the middle now use a full stop or a comma ("No data yet. Register for an event to see your stats."). The same change is made in the Nepali text, the page description shown in search results and link previews, and the sample data used by the seed script. Only wording changed.
