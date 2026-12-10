@@ -52,7 +52,7 @@ On a phone (the app is built phone-first and installs to the home screen):
 </picture>
 
 <picture>
-<img width="260" height="535" alt="WhatsApp Image 2026-12-10 at 11 48 22 PM (1)" src="https://github.com/user-attachments/assets/9c9f4244-8446-419c-a45c-b6606d9876dd" />
+<img width="260" height="538" alt="WhatsApp Image 2026-12-10 at 11 48 22 PM (1)" src="https://github.com/user-attachments/assets/9c9f4244-8446-419c-a45c-b6606d9876dd" />
 </picture>
 
 ## Tech Stack
