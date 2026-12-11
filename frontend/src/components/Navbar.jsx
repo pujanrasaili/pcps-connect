@@ -98,9 +98,13 @@ export default function Navbar() {
     navigate("/login");
   };
 
+  // The line under a link grows from the middle on hover and stays under the
+  // page you are on, so the current page is shown by more than colour.
   const linkClass = ({ isActive }) =>
-    `text-sm font-medium transition-colors hover:text-primary-500 ${
-      isActive ? "text-primary-600 dark:text-primary-300" : "text-slate-600 dark:text-slate-300"
+    `relative py-1.5 text-sm font-medium transition-colors hover:text-primary-600 dark:hover:text-primary-200 after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-center after:rounded-full after:bg-primary-500 after:transition-transform after:duration-200 hover:after:scale-x-100 focus-visible:after:scale-x-100 ${
+      isActive
+        ? "text-primary-600 dark:text-primary-300 after:scale-x-100"
+        : "text-slate-600 dark:text-slate-300 after:scale-x-0"
     }`;
 
   return (
