@@ -2,6 +2,10 @@
 
 What changed in PCPS Connect, newest first. This lists changes people notice; the full history is in `git log`.
 
+## 11 December 2026: navigation hover
+
+- **Better hover on the menu.** The links at the top of each page (Home, Clubs, Events, Contact) now draw a line under them that grows from the middle when you point at them or tab to them, and the page you are on keeps its line, so it is clear where you are even without the colour. It follows the reduced-motion setting.
+
 ## 6 December 2026: office hours
 
 - **Office hours corrected.** The Contact page said the office is open 9:00 AM to 5:00 PM. It opens at 7:00 AM, so both the English and Nepali text now say 7:00 AM to 5:00 PM.
