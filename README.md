@@ -51,6 +51,10 @@ On a phone (the app is built phone-first and installs to the home screen):
   <img src="docs/screenshots/home-mobile.png" alt="Home page on a phone" width="260">
 </picture>
 
+<picture>
+<img width="260" height="550" alt="WhatsApp Image 2026-12-10 at 11 48 22 PM (1)" src="https://github.com/user-attachments/assets/9c9f4244-8446-419c-a45c-b6606d9876dd" />
+</picture>
+
 ## Tech Stack
 
 **Frontend:** React 19, Vite, React Router, Tailwind CSS 4, Axios, Recharts, React Icons
