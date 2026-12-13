@@ -48,7 +48,7 @@ On a phone (the app is built phone-first and installs to the home screen):
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/home-mobile-dark.png">
-  <img src="docs/screenshots/home-mobile.png" height="560" alt="Home page on a phone" width="260">
+  <img src="docs/screenshots/home-mobile.png" height="558" alt="Home page on a phone" width="260">
 </picture>
 
 <picture>
