@@ -36,18 +36,18 @@
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "express-rate-limit": "^8.7.3",
+    "express-rate-limit": "^8.7.6",
     "helmet": "^8.3.0",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.12.3",
     "multer": "^2.5.0",
-    "nodemailer": "^10.3.1",
+    "nodemailer": "^10.6.6",
     "web-push": "3.6.7"
   },
   "devDependencies": {
     "jest": "^30.5.2",
     "nodemon": "^3.1.14",
-    "oxlint": "^1.95.0"
+    "oxlint": "^1.97.0"
   },
   "overrides": {
     "qs": "6.16.2"
