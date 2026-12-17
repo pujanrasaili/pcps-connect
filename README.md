@@ -2,8 +2,8 @@
 
 A full MERN stack web application built for Patan College of Professional
 Studies (PCPS), letting students explore clubs, discover events, register
-in a few clicks, and track their participation from a personal dashboard —
-with a full admin panel for staff to manage clubs, events, and student
+in a few clicks, and track their participation from a personal dashboard,
+plus a full admin panel for staff to manage clubs, events, and student
 accounts.
 
 **Live app:** https://pcps-connect.vercel.app
