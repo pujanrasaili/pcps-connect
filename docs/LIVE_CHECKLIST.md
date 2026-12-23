@@ -13,7 +13,7 @@ cd backend
 npm run smoke
 ```
 
-Every line should say PASS. If the server was asleep it can take a minute. Any FAIL line: copy it and send it to Claude.
+Every line should say PASS. If the server was asleep it can take a minute. Any FAIL line: copy it and keep it for the bug report.
 
 ## 2. Club news photo (3 min) - checks Cloudinary
 
@@ -95,8 +95,8 @@ Mark **S** as attended at an event that started between 3 hours and 3 days ago (
 
 ## 10. Nepali pages (10 min)
 
-Switch the site to Nepali and open: Privacy, Terms, an event with volunteer roles, the Dashboard, Help. Anything that is English where it should be Nepali, or Nepali that reads wrong, write down or screenshot and send to Claude. The review sheet `nepali-review.html` lists the strings to check, starting with its "Start here" section, then "New features" (alerts, notice board, activity record, poster, online link, volunteers).
+Switch the site to Nepali and open: Privacy, Terms, an event with volunteer roles, the Dashboard, Help. Anything that is English where it should be Nepali, or Nepali that reads wrong, write down or screenshot. The review sheet `nepali-review.html` lists the strings to check, starting with its "Start here" section, then "New features" (alerts, notice board, activity record, poster, online link, volunteers).
 
 ## When something fails
 
-Send Claude the exact words on screen (or a screenshot) and what you pressed. The first red line of a GitHub Actions log is the most useful thing.
+Note the exact words on screen (or take a screenshot) and what you pressed. The first red line of a GitHub Actions log is the most useful thing.
