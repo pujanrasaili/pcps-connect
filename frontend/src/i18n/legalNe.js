@@ -1,5 +1,5 @@
 // DRAFT Nepali text of the Privacy Policy and Terms of Use pages.
-// Written by Claude and NOT yet reviewed by a Nepali speaker -- review before relying on it.
+// Not yet reviewed by a Nepali speaker -- review before relying on it.
 // Each section body is a list of pieces: plain strings, or { to, text } for a link.
 const contact = { to: "/contact", text: "सम्पर्क पेज" };
 
