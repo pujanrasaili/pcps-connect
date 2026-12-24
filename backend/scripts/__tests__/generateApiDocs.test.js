@@ -55,6 +55,7 @@ describe("the real API", () => {
   });
 
   it("keeps docs/API.md up to date (run `npm run docs:api` in backend/ if this fails)", () => {
-    expect(fs.readFileSync(DOC_PATH, "utf8")).toBe(buildApiDoc(readBackendFile));
+    const actual = fs.readFileSync(DOC_PATH, "utf8").replace(/\r\n/g, "\n");
+    expect(actual).toBe(buildApiDoc(readBackendFile));
   });
 });
