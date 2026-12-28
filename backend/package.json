@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
-    "cloudinary": "^2.11.0",
+    "cloudinary": "^2.12.1",
     "compression": "^1.8.2",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "jest": "^30.5.2",
-    "oxlint": "^1.97.0"
+    "oxlint": "^1.99.0"
   },
   "overrides": {
     "qs": "6.16.2"
