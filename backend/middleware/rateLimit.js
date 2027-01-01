@@ -1,5 +1,4 @@
-const rateLimit = require("express-rate-limit");
-const { ipKeyGenerator } = require("express-rate-limit");
+const { rateLimit, ipKeyGenerator } = require("express-rate-limit");
 
 // Limits repeated login/register attempts per IP, to slow down brute-force
 // password guessing and automated account-creation spam. Doesn't apply to
